@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Wskazanie ścieżki do mapy witryny (Sitemap) dla robotów indeksujących Google i innych
+Sitemap: https://skadprzyjedzie.netlify.app/sitemap.xml
